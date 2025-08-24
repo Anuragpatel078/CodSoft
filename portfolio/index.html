@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+ <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1.0">
+ <title>personal portfolio website</title>
+ <link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="index.js">
+<script src="https://kit.fontawesome.com/00fbcfa32a.js" crossorigin="anonymous"></script>
+</head>
+<body>
+ <div id="header">
+  <div class="container">
+   <nav>
+    <img src="logo1.png" class="logo">
+    <ul>
+     <li><a href="#">home</a></li>
+     <li><a href="#">about</a></li>
+     <li><a href="#">services</a></li>
+     <li><a href="#">portfolio</a></li>
+     <li><a href="#">contact</a></li>
+
+    </ul>
+   </nav>
+   <div class="header-text">
+    <p>web developer</p>
+    <h1> Hi, I'm <span>Anurag</span><br>Patel from india </h1>
+  
+    
+   </div>
+   </div>
+  </div>
+ </div>
+
+ 
+ <!--about-->
+ <div id="about">
+  <div class="container">
+   <div class="row">
+    <div class="about-col-1">
+     <img src="photo1.png" height="400px" width="300px">
+    </div>
+    <div class="about-col-2">
+    <h1 class="sub-title">About Me</h1>
+    <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Ipsum reprehenderit magnam sequi rem harum, aliquam placeat. Numquam architecto quos, dolore corporis eveniet inventore itaque excepturi porro et in dolorum Lorem, ipsum dolor sit amet consectetur adipisicing elit. Corporis, unde. </p>
+    <div class="tab-titles">
+     <p class="tab-links active-link" onclick="opentab('skills')">Skills</p>
+     <p class="tab-links" onclick="opentab('experience')">Experience</p>
+     <p class="tab-links" onclick="opentab('education')">Education</p>
+     
+    </div>
+    <div class="tab-contents active-tab " id="skills">
+     <ul>
+      <li><span>UI/UX</span><br>Designing web/App interfaces</li>
+      <li><span>Web Development</span><br>Web app Development</li>
+      <li><span>App development</span><br>Building Android/ios apps</li>
+     </ul>
+    </div>
+
+    <div class="tab-contents" id="experience">
+     <ul>
+      <li><span>2025-Current</span><br>Intership At Codsoft for Web Development</li>
+      <li><span>april-May</span><br>Workshop At  CSI For Web Development </li>
+      <li><span>May-June</span><br>Join  Akgec Gdg Program  </li>
+     </ul>
+    </div>
+
+    <div class="tab-contents" id="education">
+     <ul>
+      <li><span>2024</span><br>B.tech in Akgec ghaziabad</li>
+      <li><span>2023</span><br>12th for MVM Hamirpur</li>
+      <li><span>2021</span><br>10th for MVM Hamirpur</li>
+     </ul>
+    </div>
+   </div>
+  </div>
+  </div>
+ </div>
+
+<!--services-->
+<div id="services">
+ <div class="container">
+  <h1 class="sub-title">My Services</h1>
+  <div class="services-list">
+   <div>
+    <i class="fa-solid fa-code"></i>
+    <h2>web design</h2>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Vel, amet. Aperiam voluptatibus magni pariatur atque.</p>
+    <a href="#">Learn more</a>
+   </div>
+    <div>
+        <i class="fa-solid fa-crop-simple"></i>
+    <h2>ui/ux design</h2>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Vel, amet. Aperiam voluptatibus magni pariatur atque.</p>
+    <a href="#">Learn more</a>
+   </div>
+    <div>
+        <i class="fa-brands fa-app-store"></i>
+    <h2>app design</h2>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Vel, amet. Aperiam voluptatibus magni pariatur atque.</p>
+    <a href="#">Learn more</a>
+   </div>
+  </div>
+ </div>
+</div>
+
+<!--mywork-->
+<div id="portfolio">
+    <div class="container">
+         <h1 class="sub-title">My work</h1>
+         <div class="work-list">
+            <div class="work">
+                <img src="work-1.png">
+                <div class="layer">
+                    <h3>Sweet Shop Website</h3>
+                    <p>The Website show you how to make a sweet and buy sweet</p>
+                    <a href="#"><i class="fa-solid fa-up-right-from-square"></i></a>
+            </div>
+            </div>
+            <div class="work">
+                <img src="work-2.png">
+                <div class="layer">
+                    <h3>Make a calculator</h3>
+                    <p>In this website you can perform a calculation</p>
+                    <a href="#"><i class="fa-solid fa-up-right-from-square"></i></a>
+            </div>
+            </div>
+            <div class="work">
+                <img src="work-3.png">
+                <div class="layer">
+                    <h3>shoes landing page</h3>
+                    <p>In this you can buy shoes</p>
+                    <a href="#"><i class="fa-solid fa-up-right-from-square"></i></a>
+            </div>
+            </div>
+        </div>
+        <a href="#" class="btn">see more</a>
+    </div>
+</div>
+<!--contact-->
+<div id="contact">
+    <div class="container">
+        <div class="row">
+            <div class="contact-left">
+                <h1 class="sub-title">contact me</h1>
+                <p><i class="fas fa-paper-plane"></i>ap4254893@gmail.com</p>
+                <p><i class="fas fa-phone-square-alt"></i>9170-------</p>
+                <div class="social-icons">
+                    <a href=""><i class="fa-brands fa-facebook"></i></a>
+                     <a href=""><i class="fa-brands fa-twitter-square"></i></a>
+                      <a href=""><i class="fa-brands fa-instagram"></i></a>
+                       <a href=""><i class="fa-brands fa-linkedin"></i></a> 
+                </div>
+                <a href="" download class="btn btn2">Download CV</a>
+            
+            </div>
+            <div class="contact-right">
+                <form>
+                    <input type="text" name="Name" placeholder="your name" required>
+                    <input type="email" name="email" placeholder="your email" required>
+                    <textarea name="message"
+                    id="" rows="6"></textarea>
+                    <buttom type="submit" class="btn btn2">submit</buttom>
+                </form>
+            </div>
+        </div>
+    </div>
+    <div class="Copyright">
+        <p>Copyright © Anurag. Made with <i class="fas fa-heart"></i>all right reversed </p>
+    </div>
+</div>
+
+
+
+ <script>
+ var tablinks = document.getElementsByClassName("tab-links");
+  var tabcontents= document.getElementsByClassName("tab-contents");
+  function opentab(tabname){
+   for(tablink of tablinks){
+    tablink.classList.remove("active-link");
+   }
+   for(tabcontent of tabcontents){
+    tabcontent.classList.remove("active-tab");
+   }
+      event.currentTarget.classList.add("active-link");
+      document.getElementById(tabname).classList.add("active-tab");
+  }
+ </script>
+</body>
+</html>
